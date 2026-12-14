@@ -1,0 +1,202 @@
+/**
+ * Custom keyframes for landing page & UI animations.
+ * Tailwind can apply animations but cannot define these keyframe sequences.
+ */
+
+@keyframes ww-hero-in {
+	from {
+		opacity: 0;
+		transform: translateY(30px);
+	}
+	to {
+		opacity: 1;
+		transform: none;
+	}
+}
+
+.hero-in {
+	animation: ww-hero-in 0.9s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+.hero-in-1 {
+	animation-delay: 0.12s;
+}
+.hero-in-2 {
+	animation-delay: 0.24s;
+}
+.hero-in-3 {
+	animation-delay: 0.36s;
+}
+.hero-in-4 {
+	animation-delay: 0.48s;
+}
+
+.reveal {
+	opacity: 0;
+	transform: translateY(28px);
+	transition:
+		opacity 0.8s cubic-bezier(0.2, 0.7, 0.2, 1),
+		transform 0.8s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+.reveal.is-visible {
+	opacity: 1;
+	transform: none;
+}
+
+@keyframes ww-float {
+	0%,
+	100% {
+		transform: translateY(0);
+	}
+	50% {
+		transform: translateY(-14px);
+	}
+}
+.animate-float {
+	animation: ww-float 6s ease-in-out infinite;
+}
+.animate-float-delayed {
+	animation: ww-float 7s ease-in-out -2.5s infinite;
+}
+
+@keyframes ww-marquee {
+	from {
+		transform: translateX(0);
+	}
+	to {
+		transform: translateX(-50%);
+	}
+}
+.animate-marquee {
+	animation: ww-marquee 32s linear infinite;
+}
+
+@keyframes ww-orb {
+	0%,
+	100% {
+		transform: translate(0, 0) scale(1);
+	}
+	33% {
+		transform: translate(40px, -30px) scale(1.1);
+	}
+	66% {
+		transform: translate(-30px, 20px) scale(0.95);
+	}
+}
+.animate-orb {
+	animation: ww-orb 18s ease-in-out infinite;
+}
+
+@keyframes ww-pin-pop {
+	0% {
+		transform: scale(0.5);
+		opacity: 0;
+	}
+	60% {
+		transform: scale(1.12);
+		opacity: 1;
+	}
+	100% {
+		transform: scale(1);
+		opacity: 1;
+	}
+}
+.pin-pop {
+	animation: ww-pin-pop 0.5s ease-out both;
+}
+
+@keyframes ww-progress {
+	from {
+		width: 8%;
+	}
+	to {
+		width: 94%;
+	}
+}
+.animate-progress {
+	animation: ww-progress 3.6s ease-in-out infinite alternate;
+}
+
+@keyframes ww-typing {
+	0%,
+	80%,
+	100% {
+		opacity: 0.25;
+		transform: translateY(0);
+	}
+	40% {
+		opacity: 1;
+		transform: translateY(-3px);
+	}
+}
+.typing-dot {
+	animation: ww-typing 1.2s infinite;
+}
+.typing-dot:nth-child(2) {
+	animation-delay: 0.15s;
+}
+.typing-dot:nth-child(3) {
+	animation-delay: 0.3s;
+}
+
+@keyframes ww-slide-up-in {
+	from {
+		opacity: 0;
+		transform: translateY(16px) scale(0.98);
+	}
+	to {
+		opacity: 1;
+		transform: none;
+	}
+}
+.slide-up-in {
+	animation: ww-slide-up-in 0.4s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+
+@keyframes ww-fade-up-in {
+	from {
+		opacity: 0;
+		transform: translateY(12px);
+	}
+	to {
+		opacity: 1;
+		transform: none;
+	}
+}
+.fade-up-in {
+	animation: ww-fade-up-in 0.6s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+
+@keyframes ww-eq {
+	0%,
+	100% {
+		height: 25%;
+	}
+	50% {
+		height: 100%;
+	}
+}
+.eq-bar {
+	height: 40%;
+	animation: ww-eq 0.9s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.hero-in,
+	.animate-float,
+	.animate-float-delayed,
+	.animate-marquee,
+	.animate-orb,
+	.pin-pop,
+	.animate-progress,
+	.typing-dot,
+	.slide-up-in,
+	.fade-up-in,
+	.eq-bar {
+		animation: none !important;
+	}
+	.reveal {
+		opacity: 1;
+		transform: none;
+		transition: none;
+	}
+}
