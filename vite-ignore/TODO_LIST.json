@@ -1,0 +1,37 @@
+{
+  "summary": "Dashboard-Übersicht, Diagramme, Audioplayer, Upload-Schutz, E-Mail-Branding, Hostinger-SMTP",
+  "todos": [
+    {
+      "id": 1,
+      "description": "Datenbank: Aktivitätsprotokoll, Upload-Regeln, E-Mail-Branding-Felder",
+      "files": [],
+      "status": "complete"
+    },
+    {
+      "id": 2,
+      "description": "Übersicht mit Balken-/Kreisdiagrammen, letzter Anmeldung & Schnellaktionen",
+      "files": [],
+      "status": "complete"
+    },
+    {
+      "id": 3,
+      "description": "Audioplayer & Upload-Sicherheitsprüfung",
+      "files": [],
+      "status": "complete"
+    },
+    {
+      "id": 4,
+      "description": "E-Mail-Branding-Center & Versand über Hostinger SMTP",
+      "files": [],
+      "status": "complete"
+    },
+    {
+      "id": 5,
+      "description": "Fehlerprüfung",
+      "files": [],
+      "status": "complete"
+    }
+  ],
+  "createdAt": "2026-11-29T08:44:26.177Z",
+  "updatedAt": "2026-11-29T08:55:41.661Z"
+}
